@@ -30,4 +30,4 @@ Configurar y comprobar los servicios de red en un entorno Linux, aplicando los c
 
 **Adrian Bueno**
 
-**Carrera:** Tecnología de la Información
+**Carrera:** Administración de Infraestructura y Plataformas Tecnológicas
