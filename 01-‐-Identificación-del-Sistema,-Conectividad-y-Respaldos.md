@@ -30,6 +30,7 @@ Se comprueba la conectividad hacia Internet mediante diez paquetes ICMP:
 ```bash
 ping -c 10 8.8.8.8
 ```
+<img width="595" height="258" alt="Captura de pantalla 2026-11-21 174524" src="https://github.com/user-attachments/assets/881e92ef-e543-4a44-8d28-e51ec0fdd9f9" />
 
 La prueba permite verificar la comunicación con el servidor DNS público de Google.
 
@@ -40,10 +41,12 @@ Se revisa el directorio donde se almacenaron los respaldos de configuración:
 ```bash
 sudo ls -lh /root/backups_interciclo/
 ```
+<img width="618" height="112" alt="Captura de pantalla 2026-11-21 174559" src="https://github.com/user-attachments/assets/4ba6d9a5-fd80-460b-9953-dd805f6faff9" />
 
 Se comprueba la existencia de los archivos:
 
 - `named.conf.original`
 - `sshd_config.original`
+
 
 Estos respaldos permiten conservar las configuraciones originales de DNS y SSH.
