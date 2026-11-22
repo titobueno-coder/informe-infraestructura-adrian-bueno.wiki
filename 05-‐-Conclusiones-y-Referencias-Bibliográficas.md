@@ -33,3 +33,7 @@ Las siguientes fuentes corresponden a documentación oficial utilizada como apoy
 5. **firewalld Project.** (s. f.). *How to open a port or service*.  
    https://firewalld.org/documentation/howto/open-a-port-or-service
 
+## 5.3 Evidencias finales
+
+La configuración y las pruebas realizadas durante la práctica se encuentran documentadas en las páginas anteriores de este Wiki, junto con sus respectivas evidencias de funcionamiento.
+
